@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-lenis">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <title>Chosen</title>
+</head>
+
+<body class="home">
+    <div class="wrapper">
+        <svg display="none">
+    <symbol id="arrow" viewBox="0 0 24 20">
+        <g>
+            <path
+                d="M24.0008 10.0006C24.0008 10.2658 23.8954 10.5201 23.7079 10.7077C23.5204 10.8952 23.266 11.0006 23.0008 11.0006H3.41454L10.7083 18.2931C10.8012 18.386 10.8749 18.4963 10.9252 18.6177C10.9755 18.7391 11.0013 18.8692 11.0013 19.0006C11.0013 19.132 10.9755 19.2621 10.9252 19.3835C10.8749 19.5048 10.8012 19.6151 10.7083 19.7081C10.6154 19.801 10.5051 19.8747 10.3837 19.9249C10.2623 19.9752 10.1322 20.0011 10.0008 20.0011C9.86939 20.0011 9.73928 19.9752 9.61789 19.9249C9.4965 19.8747 9.3862 19.801 9.29329 19.7081L0.293287 10.7081C0.20031 10.6152 0.126551 10.5049 0.0762269 10.3835C0.0259027 10.2621 0 10.132 0 10.0006C0 9.86914 0.0259027 9.73901 0.0762269 9.61762C0.126551 9.49622 0.20031 9.38593 0.293287 9.29306L9.29329 0.293056C9.48093 0.105415 9.73542 -1.97712e-09 10.0008 0C10.2662 1.97712e-09 10.5206 0.105415 10.7083 0.293056C10.8959 0.480697 11.0013 0.735192 11.0013 1.00056C11.0013 1.26592 10.8959 1.52042 10.7083 1.70806L3.41454 9.00056H23.0008C23.266 9.00056 23.5204 9.10591 23.7079 9.29345C23.8954 9.48099 24.0008 9.73534 24.0008 10.0006Z" />
+        </g>
+    </symbol>
+</svg>
+        <header class="header default">
+    <div class="header__main">
+        <div class="header__container container">
+            <div class="header__row">
+                <nav class="header__menu" data-da="mobile-header__inner, 1, 768.98">
+                    <ul>
+                        <li>
+                            <a href="/" class="link-scroll" data-scroll="about">About the Film</a>
+                        </li>
+                        <li>
+                            <a href="/" class="link-scroll" data-scroll="synopsis">Synopsis</a>
+                        </li>
+                        <li>
+                            <a href="/" class="link-scroll" data-scroll="why-now">Why Now</a>
+                        </li>
+                        <li>
+                            <a href="/" class="link-scroll" data-scroll="vision">The Vision</a>
+                        </li>
+                        <li>
+                            <a href="/" class="link-scroll" data-scroll="involved">Get Involved</a>
+                        </li>
+                    </ul>
+                    <ul class="header__menu-pages">
+                        <li>
+                            <a href="contact.html" class="btn btn_white">
+                                <span class="btn__inner">
+                                    <span class="btn__content">
+
+                                        <span class="btn__text">Contact</span>
+                                    </span>
+                                    <span class="btn__content">
+                                        <span class="btn__text">Contact</span>
+                                    </span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <button class="header__burger">
+                    <img src="img/icons/burger.svg" alt="burger-lines">
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="header__mobile mobile-header">
+        <div class="mobile-header__container container">
+            <div class="mobile-header__body">
+                <div class="mobile-header__inner">
+                    <button class="mobile-header__close">
+                        <img src="img/icons/close.svg" alt="close">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+        <main>
+            <section class="banner">
+                <div class="banner__bg ibg">
+                    <img src="img/banner/01.jpg" alt="banner">
+                </div>
+                <div class="banner__container container">
+                    <div class="banner__body">
+                        <div class="banner__content">
+                            <h1 class="banner__logo">
+                                <span class="text-inner animate__animated"
+                                    style="animation-delay: 0.8s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content animate__animated"
+                                        style="animation-delay: 0.8s; animation-name: fadeInUpTextContent;">
+                                        <a href="index.html"><img src="img/logo.png" alt="Chosen"></a>
+                                    </span>
+                                </span>
+                            </h1>
+                            <h2 class="banner__subtitle">
+                                <span class="text-inner animate__animated"
+                                    style="animation-delay: 1.2s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content animate__animated"
+                                        style="animation-delay: 1.2s; animation-name: fadeInUpTextContent;">
+                                        <img src="img/banner-subtitle.png"
+                                            alt="The most celebrated, and vilified, people on earth.">
+                                    </span>
+                                </span>
+                            </h2>
+                            <a href="#" class="banner__btn btn btn_border-white animate__animated animate__fadeInUp"
+                                style="animation-delay: 2s; animation-name: fadeInUpBlock;">
+                                <span class="btn__inner">
+                                    <span class="btn__content">
+                                        <span class="btn__icon btn__icon_youtube">
+                                            <img src="img/icons/youtube.png" alt="youtube-img">
+                                        </span>
+                                        <span class="btn__text">Watch The trailer</span>
+                                    </span>
+                                    <span class="btn__content">
+                                        <span class="btn__icon btn__icon_youtube">
+                                            <img src="img/icons/youtube.png" alt="youtube-img">
+                                        </span>
+                                        <span class="btn__text">Watch The trailer</span>
+                                    </span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="banner__awards awards">
+                            <div class="awards__item animate__animated animate__fadeInUp"
+                                style="animation-delay: 2.3s; animation-name: fadeInUpBlock;">
+                                <div class="awards__image">
+                                    <img src="img/awards/01.png" alt="award">
+                                </div>
+                            </div>
+                            <div class="awards__item animate__animated animate__fadeInUp"
+                                style="animation-delay: 2.3s; animation-name: fadeInUpBlock;">
+                                <div class="awards__image">
+                                    <img src="img/awards/02.png" alt="award">
+                                </div>
+                            </div>
+                            <div class="awards__item animate__animated animate__fadeInUp"
+                                style="animation-delay: 2.3s; animation-name: fadeInUpBlock;">
+                                <div class="awards__image">
+                                    <img src="img/awards/03.png" alt="award">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="about" id="about">
+                <div class="about__body">
+                    <div class="about__container container">
+                        <div class="about__content">
+                            <h2 class="about__title">
+                                <span class="text-inner animate__animated" style="animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-name: fadeInUpTextContent;">
+                                        About the Film
+                                    </span>
+                                </span>
+                            </h2>
+                            <div class="about__subtitle subtitle">
+                                <span class="text-inner wow animate__animated"
+                                    style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                        <p>
+                                            For thousands of years, one people have stood at the center of history,
+                                            admired for their brilliance, condemned for their power, and hunted for
+                                            their identity.
+                                        </p>
+                                    </span>
+                                </span>
+                            </div>
+                            <div class="about__text text">
+                                <span class="text-inner wow animate__animated"
+                                    style="animation-delay: 0.4s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-delay: 0.4s; animation-name: fadeInUpTextContent;">
+                                        <p>
+                                            Today, as the Jewish state faces accusations of genocide and antisemitism
+                                            spreads from campuses to capitals, the same ancient question resurfaces:<br>
+                                            Why
+                                            the Jews? CHOSEN is a bold, unflinching documentary that confronts this
+                                            question head-on. Through raw, unscripted interviews with global leaders,
+                                            activists, artists, and thinkers — both Jewish and non-Jewish. The film
+                                            explores the fascination, resentment, and myth that have followed this
+                                            people through time.
+                                        </p>
+                                    </span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="about__slider slider-about wow animate__animated animate__fadeInUp"
+                            style="animation-name: fadeInUpBlock;">
+                            <div class="slider-about__body">
+                                <div class="slider-about__swiper swiper">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="slider-about__image">
+                                                <img src="img/about/01.jpg" alt="about-img">
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="slider-about__image">
+                                                <img src="img/about/02.jpg" alt="about-img">
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="slider-about__image">
+                                                <img src="img/about/03.jpg" alt="about-img">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="synopsis" id="synopsis">
+                <div class="synopsis__bg ibg">
+                    <img src="img/banner/01.jpg" alt="synopsis-bg">
+                </div>
+                <div class="synopsis__body">
+                    <div class="synopsis__container container">
+                        <h2 class="synopsis__title">
+                            <span class="text-inner animate__animated" style="animation-name: fadeInUpTextInner;">
+                                <span class="text-content wow animate__animated"
+                                    style="animation-name: fadeInUpTextContent;">
+                                    Synopsis
+                                </span>
+                            </span>
+                        </h2>
+                        <div class="synopsis__content">
+                            <div class="synopsis__left">
+                                <div class="synopsis__subtitle subtitle">
+                                    <span class="text-inner wow animate__animated"
+                                        style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                        <span class="text-content wow animate__animated"
+                                            style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                            <p>
+                                                From the ashes of the<br> Holocaust to the headlines of today, CHOSEN
+                                                traces
+                                                the world’s complex relationship with the Jewish people.
+                                            </p>
+                                        </span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="synopsis__right">
+                                <div class="synopsis__text text">
+                                    <span class="text-inner wow animate__animated"
+                                        style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                        <span class="text-content wow animate__animated"
+                                            style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                            <p>
+                                                From the ashes of the Holocaust to the headlines of today, CHOSEN traces
+                                                the world’s complex relationship with the Jewish people.
+                                            </p>
+                                        </span>
+                                    </span>
+                                </div>
+                                <div class="synopsis__navigation navigation wow animate__animated animate__fadeInUp"
+                                    style="animation-name: fadeInUpBlock;">
+                                    <div class="navigation__btns">
+                                        <button class="navigation__btn navigation__btn_prev slider-synopsis__btn_prev">
+                                            <svg>
+                                                <use xlink:href="#arrow"></use>
+                                            </svg>
+                                        </button>
+                                        <button class="navigation__btn navigation__btn_next slider-synopsis__btn_next">
+                                            <svg>
+                                                <use xlink:href="#arrow"></use>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="synopsis__slider slider-synopsis wow animate__animated animate__fadeInUp"
+                            style="animation-name: fadeInUpBlock;">
+                            <div class="slider-synopsis__body">
+                                <div class="slider-synopsis__swiper swiper">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="slider-synopsis__image">
+                                                <img src="img/synopsis/01.jpg" alt="synopsis-img">
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="slider-synopsis__image">
+                                                <img src="img/synopsis/02.jpg" alt="synopsis-img">
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="slider-synopsis__image">
+                                                <img src="img/synopsis/03.jpg" alt="synopsis-img">
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="slider-synopsis__image">
+                                                <img src="img/synopsis/04.jpg" alt="synopsis-img">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="why-now" id="why-now">
+                <div class="why-now__body">
+                    <div class="why-now__container container">
+                        <div class="why-now__row">
+                            <div class="why-now__left">
+                                <div class="why-now__content">
+                                    <h2 class="why-now__title">
+                                        <span class="text-inner animate__animated"
+                                            style="animation-name: fadeInUpTextInner;">
+                                            <span class="text-content wow animate__animated"
+                                                style="animation-name: fadeInUpTextContent;">
+                                                Why Now
+                                            </span>
+                                        </span>
+                                    </h2>
+                                    <div class="why-now__subtitle subtitle">
+                                        <span class="text-inner wow animate__animated"
+                                            style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                            <span class="text-content wow animate__animated"
+                                                style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                                <p>
+                                                    Antisemitism is resurging. Israel is on trial in the court of global
+                                                    opinion.
+                                                    Jewish identity is once again politicized, weaponized, and
+                                                    misunderstood.
+                                                </p>
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <div class="why-now__text text">
+                                        <span class="text-inner wow animate__animated"
+                                            style="animation-delay: 0.4s; animation-name: fadeInUpTextInner;">
+                                            <span class="text-content wow animate__animated"
+                                                style="animation-delay: 0.4s; animation-name: fadeInUpTextContent;">
+                                                <p>
+                                                    In a time when misinformation spreads faster than truth, CHOSEN
+                                                    seeks to
+                                                    understand — not defend, not accuse — but understand what lies
+                                                    behind
+                                                    the
+                                                    world’s love and hatred of Jews.
+                                                </p>
+                                            </span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="why-now__small-img wow animate__animated animate__fadeInUp"
+                                    style="animation-name: fadeInUpBlock;">
+                                    <img src="img/why-now/01.jpg" alt="why-now-img">
+                                </div>
+                            </div>
+                            <div class="why-now__right">
+                                <div class="why-now__big-img wow animate__animated animate__fadeInUp"
+                                    style="animation-name: fadeInUpBlock;">
+                                    <img src="img/why-now/02.jpg" alt="why-now-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="vision" id="vision">
+                <div class="vision__bg ibg">
+                    <img src="img/vision/bg.jpg" alt="vision-bg">
+                </div>
+                <div class="vision__container container">
+                    <div class="vision__body">
+                        <div class="vision__left">
+                            <div class="vision__image wow animate__animated animate__fadeInUp"
+                                style="animation-name: fadeInUpBlock;">
+                                <img src="img/vision/01.jpg" alt="vision-img">
+                            </div>
+                            <div class="vision__text text">
+                                <span class="text-inner wow animate__animated"
+                                    style="animation-delay: 0.4s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-delay: 0.4s; animation-name: fadeInUpTextContent;">
+                                        <p>
+                                            The documentary combines high-end cinematography with unfiltered testimony,
+                                            weaving personal stories with historical and cultural insight.
+                                        </p>
+                                    </span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="vision__right">
+                            <h2 class="vision__title">
+                                <span class="text-inner animate__animated" style="animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-name: fadeInUpTextContent;">
+                                        The Vision
+                                    </span>
+                                </span>
+                            </h2>
+                            <div class="vision__subtitle subtitle">
+                                <span class="text-inner wow animate__animated"
+                                    style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                        <p>
+                                            CHOSEN is more than a film — it’s a conversation the world has avoided for
+                                            too long.
+                                        </p>
+                                    </span>
+                                </span>
+                            </div>
+                            <div class="vision__text text">
+                                <span class="text-inner wow animate__animated"
+                                    style="animation-delay: 0.4s; animation-name: fadeInUpTextInner;">
+                                    <span class="text-content wow animate__animated"
+                                        style="animation-delay: 0.4s; animation-name: fadeInUpTextContent;">
+                                        <p>
+                                            The documentary combines high-end cinematography with unfiltered testimony,
+                                            weaving personal stories with historical and cultural insight.<br>
+                                            Visually, it will draw from the tone of The Fog of War, 13th, and The Social
+                                            Dilemma — intimate, stark, and human.
+                                        </p>
+                                    </span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="involveded" id="involved">
+                <div class="involveded__bg ibg">
+                    <img src="img/involveded/bg.jpg" alt="involveded-bg">
+                </div>
+                <div class="involveded__top">
+                    <div class="involveded__container container">
+                        <h2 class="involveded__title">
+                            <span class="text-inner animate__animated" style="animation-name: fadeInUpTextInner;">
+                                <span class="text-content wow animate__animated"
+                                    style="animation-name: fadeInUpTextContent;">
+                                    Get Involved
+                                </span>
+                            </span>
+                        </h2>
+                        <div class="involveded__subtitle subtitle">
+                            <span class="text-inner wow animate__animated"
+                                style="animation-delay: 0.2s; animation-name: fadeInUpTextInner;">
+                                <span class="text-content wow animate__animated"
+                                    style="animation-delay: 0.2s; animation-name: fadeInUpTextContent;">
+                                    <p>
+                                        CHOSEN is currently in production. Be part of bringing this story to life:
+                                    </p>
+                                </span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="involveded__running-line running-line">
+                    <div class="running-line__inner">
+                        <span><img src="img/involveded/text-line.png" alt="text-line"></span>
+                        <span><img src="img/involveded/text-line.png" alt="text-line"></span>
+                        <span><img src="img/involveded/text-line.png" alt="text-line"></span>
+                    </div>
+                </div>
+                <div class="involveded__body">
+                    <div class="involveded__container container">
+                        <div class="involveded__items">
+                            <div class="involveded__item item-involveded wow animate__animated animate__fadeInUp"
+                                style="animation-name: fadeInUpBlock;">
+                                <div class="item-involveded__image">
+                                    <img src="img/involveded/01.jpg" alt="involveded-img">
+                                </div>
+                                <div class="item-involveded__text text">
+                                    <p>
+                                        Support the Film<br>
+                                        Donate or invest in production.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="involveded__item item-involveded wow animate__animated animate__fadeInUp"
+                                style="animation-name: fadeInUpBlock;">
+                                <div class="item-involveded__image">
+                                    <img src="img/involveded/02.jpg" alt="involveded-img">
+                                </div>
+                                <div class="item-involveded__text text">
+                                    <p>
+                                        Join the Conversation<br>
+                                        Subscribe for updates and early screenings.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="involveded__item item-involveded wow animate__animated animate__fadeInUp"
+                                style="animation-name: fadeInUpBlock;">
+                                <div class="item-involveded__image">
+                                    <img src="img/involveded/03.jpg" alt="involveded-img">
+                                </div>
+                                <div class="item-involveded__text text">
+                                    <p>
+                                        Share Your Voice<br>
+                                        Tell us your story or recommend someone to interview.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+    <div class="footer__body">
+        <div class="footer__logo">
+            <span class="text-inner animate__animated"
+                style="animation-duration: 2s; animation-name: fadeInUpTextInner;">
+                <span class="text-content wow animate__animated" style="animation-name: fadeInUpTextContent;">
+                    <img src="img/logo.png" alt="CHOSEN">
+                </span>
+            </span>
+        </div>
+        <div class="footer__content">
+            <div class="footer__container container">
+                <h2 class="footer__title">
+                    Follow the Journey
+                </h2>
+                <div class="footer__socials socials">
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <img src="img/icons/socials/instagram.svg" alt="instagram">
+                                <span class="text">Instagram</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="img/icons/socials/youtube.svg" alt="youtube">
+                                <span>YouTube</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="img/icons/socials/x.svg" alt="x">
+                                <span>X (Twitter)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="img/icons/socials/substrack.svg" alt="substrack">
+                                <span>Substack</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer__container container">
+        <span class="footer__line"></span>
+    </div>
+    <div class="footer__bottom">
+        <div class="footer__container container">
+            <div class="footer__text-block">
+                <div class="footer__text text">
+                    <span class="text-inner wow animate__animated"
+                        style="animation-delay: 0.4s; animation-name: fadeInUpTextInner;">
+                        <span class="text-content wow animate__animated"
+                            style="animation-delay: 0.4s; animation-name: fadeInUpTextContent;">
+                            <p>
+                                A film about identity, power, and the price of being chosen.
+                            </p>
+                        </span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.location.pathname === '/' && window.location.hash) {
+                let targetId = window.location.hash.substring(1);
+                let el = document.getElementById(targetId);
+
+                if (el) {
+                    setTimeout(() => {
+                        el.scrollIntoView({ behavior: 'smooth' });
+                    }, 100);
+                }
+            }
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="js/app.min.js"></script>
+</body>
+
+</html>
